@@ -408,6 +408,10 @@ const SupportedMods = {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/druidcraft-regrown",
     Modrinth: null
     },
+    "Dwarf's Tyranny": {
+    CurseForge: "https://www.curseforge.com/minecraft/mc-mods/dwarfs-tyranny",
+    Modrinth: null
+    },
     "Easy Steel & More": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/easy-steel-forge",
     Modrinth: null
@@ -579,6 +583,10 @@ const SupportedMods = {
     "Gobber [Fabric]": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/gobber-fabric",
     Modrinth: null
+    },
+    'Goety - The Dark Arts': {
+    CurseForge: "https://www.curseforge.com/minecraft/mc-mods/goety",
+    Modrinth: "https://modrinth.com/mod/goety"
     },
     "Good Night's Sleep": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/good-nights-sleep",
@@ -1172,6 +1180,10 @@ const SupportedMods = {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/survival-instinct",
     Modrinth: "https://modrinth.com/mod/survival-instinct"
     },
+    'TARDIS Refined': {
+    CurseForge: "https://www.curseforge.com/minecraft/mc-mods/tardis-refined",
+    Modrinth: "https://modrinth.com/mod/tardis-refined"
+    },
     "Tech Reborn": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/techreborn",
     Modrinth: null
@@ -1183,6 +1195,10 @@ const SupportedMods = {
     "Terramity": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/terramity",
     Modrinth: "https://modrinth.com/mod/terramity"
+    },
+    'Thaumaturge': {
+    CurseForge: "https://www.curseforge.com/minecraft/mc-mods/thaumaturge",
+    Modrinth: null
     },
     "TheElementGuy's More Metals and Ores": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/theelementguys-more-metals",

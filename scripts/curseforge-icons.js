@@ -1,6 +1,6 @@
 'use strict';
 
-// Static fallback icons for supported projects that do not have a Modrinth page.
+// Verified project icon URLs for supported mods, including CurseForge-only projects.
 window.CurseForgeIcons = Object.freeze({
   'Vanilla': '../assets/minecraft-vanilla.png',
   'Aether\'s Delight': 'https://cdn.modrinth.com/data/XUztKPS9/788ee6bf6486b1af8e3c469c7398a80702d8a321.png',
@@ -25,6 +25,7 @@ window.CurseForgeIcons = Object.freeze({
   'Create Nuclear': 'https://cdn.modrinth.com/data/z611fdf7/100fd84c2390fd4bde548e30b9624ee1fa32c018_96.webp',
   'Craft Spawn Eggs & Spawners': 'https://media.forgecdn.net/avatars/thumbnails/1690/30/64/64/639072853631936677.png',
   'Dungeons And Combat': 'https://media.forgecdn.net/avatars/thumbnails/1149/19/64/64/638716122315634730.png',
+  'Dwarf\'s Tyranny': 'https://media.forgecdn.net/avatars/thumbnails/2101/504/256/256/639270476517004486.png',
   'Druidcraft Regrown': 'https://media.forgecdn.net/avatars/thumbnails/1917/610/256/256/639195510009592860.png',
   'Easy Steel & More': 'https://media.forgecdn.net/avatars/thumbnails/250/580/64/64/637179355934597485.png',
   'End Ores': 'https://media.forgecdn.net/avatars/thumbnails/725/988/64/64/638078310955155430.png',
@@ -93,7 +94,9 @@ window.CurseForgeIcons = Object.freeze({
   'Stalwart Dungeons': 'https://media.forgecdn.net/avatars/thumbnails/798/613/64/64/638160518353786203.png',
   'Subterranean Expansion | Cave Update': 'https://cdn.modrinth.com/data/8eTiXwZJ/9da53a25e67950dec47182f4d744a87bfd4c0e34_96.webp',
   'Survival Instinct': 'https://cdn.modrinth.com/data/qs326NDd/2d3d2a1d81c1b8a1b62996f0a9b379bb85bf86aa.png',
+  'TARDIS Refined': 'https://cdn.modrinth.com/data/nqVt6aES/f24930555b2256e434801069a2c9d9229326fded_96.webp',
   'Tech Reborn': 'https://media.forgecdn.net/avatars/thumbnails/169/440/64/64/636715176146379845.png',
+  'Thaumaturge': 'https://media.forgecdn.net/avatars/thumbnails/2099/401/256/256/639269710861347000.png',
   'The Indigo': 'https://media.forgecdn.net/avatars/thumbnails/1082/187/64/64/638622422521397462.png',
   'The Lead Age': 'https://cdn.modrinth.com/data/zv6Yo2mC/25055e83b32494e074f23db8f55379057bc6e729.png',
   'The Midnight Lurker': 'https://cdn.modrinth.com/data/obLxUQbm/3d26118a983a3a1f2298c879301db370f4a72805_96.webp',
