@@ -164,6 +164,10 @@ const SupportedMods = {
         CurseForge: "https://www.curseforge.com/minecraft/mc-mods/astral-dimension",
         Modrinth: null
     },
+    "Atlantis": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/atlantis",
+        Modrinth: "https://modrinth.com/mod/atlantis"
+    },
     "Basic End Ores": {
         CurseForge: "https://www.curseforge.com/minecraft/mc-mods/basic-end-ores",
         Modrinth: null,
@@ -219,6 +223,10 @@ const SupportedMods = {
     "Butchery": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/butchery",
     Modrinth: "https://modrinth.com/mod/butchery"
+    },
+    "ByteBuddies": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/bytebuddies",
+        Modrinth: null
     },
     "Call of Yucután": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/call-of-yucutan",
@@ -295,6 +303,10 @@ const SupportedMods = {
     "Create (Fabric)": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/create-fabric",
     Modrinth: "https://modrinth.com/mod/create-fabric"
+    },
+    "Create Cosmonautics": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/create-cosmonautics",
+        Modrinth: "https://modrinth.com/mod/create-cosmonatics"
     },
     "Create Nuclear": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/createnuclear",
@@ -443,6 +455,10 @@ const SupportedMods = {
     "End Reborn": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/end-reborn-mc",
     Modrinth: "https://modrinth.com/mod/end-reborn"
+    },
+    "Ender IO: Evolution": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/enderio-evolution",
+        Modrinth: "https://modrinth.com/mod/enderio_evolution"
     },
     "Enderite CJ Edition": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/enderite-cj-edition",
@@ -952,6 +968,10 @@ const SupportedMods = {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/prehistoric-fauna",
     Modrinth: "https://modrinth.com/mod/prehistoric-fauna"
     },
+    "Primal Magick": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/primal-magick",
+        Modrinth: "https://modrinth.com/mod/primal-magick"
+    },
     "Progression Reborn": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/progression-reborn",
     Modrinth: "https://modrinth.com/mod/progression-reborn"
@@ -963,6 +983,10 @@ const SupportedMods = {
     "Project Red - Exploration": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/project-red-exploration",
     Modrinth: null
+    },
+    "Project: Explosive": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/project-explosive",
+        Modrinth: "https://modrinth.com/mod/project-explosive"
     },
     "Psychedelic Drug Chemistry": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/psychadelic-experience",
@@ -1019,6 +1043,10 @@ const SupportedMods = {
     "Roost 2: Flying Higher": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/roost-2-flying-higher",
     Modrinth: null
+    },
+    "Roundabout: The JoJo Mod": {
+        CurseForge: "https://www.curseforge.com/minecraft/mc-mods/roundabout-the-jojo-mod",
+        Modrinth: "https://modrinth.com/mod/roundabout_the_jojo_mod"
     },
     "RPG style More Weapons!": {
     CurseForge: "https://www.curseforge.com/minecraft/mc-mods/rpg-style-more-weapons",
